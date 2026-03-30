@@ -1,3 +1,4 @@
 *.csv
 artifacts/
 mws-ai-agents-2026/
+.env
